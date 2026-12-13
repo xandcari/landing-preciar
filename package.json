@@ -1,0 +1,12 @@
+{
+  "name": "landing-preciar",
+  "version": "1.0.0",
+  "description": "Landing de Preciar (Equipo 27, Innova Lab) con un servidor básico para revisar la página.",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test server/server.test.js"
+  }
+}

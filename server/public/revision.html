@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Revisión · Preciar</title>
+<style>
+:root{--marino:#101b3b;--celeste:#58b4f0;--papel:#faf6ee;--gris:#4a5470}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--marino);font:17px/1.6 system-ui,"Segoe UI",sans-serif}
+main{width:min(640px,100% - 40px);margin:48px auto}
+h1{font-size:1.9rem;line-height:1.15;margin:0 0 8px}
+p{color:var(--gris);margin:0 0 20px}
+label{display:block;font-weight:600;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;font:inherit;border:1.5px solid rgba(16,27,59,.35);border-radius:10px;background:#fff;color:var(--marino)}
+textarea{min-height:140px;resize:vertical}
+:focus-visible{outline:3px solid var(--marino);outline-offset:2px}
+button{margin-top:20px;min-height:46px;padding:0 22px;border:0;border-radius:12px;background:var(--marino);color:#fff;font:700 1rem inherit;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#estado{margin-top:16px;font-weight:600}
+.ok{color:#1b6b34}.mal{color:#a12020}
+a{color:#2b5fd9}
+</style>
+</head>
+<body>
+<main>
+  <h1>Revisión de la página de Preciar</h1>
+  <p>Dejá tus comentarios sobre lo que ves: textos, diseño, errores o ideas. <a href="/">Ver la página</a></p>
+  <form id="f" novalidate>
+    <label for="nombre">Tu nombre (opcional)</label>
+    <input id="nombre" name="nombre" maxlength="80" autocomplete="name">
+    <label for="seccion">Sección</label>
+    <select id="seccion" name="seccion">
+      <option>General</option><option>Portada</option><option>Calculadora</option><option>¿Te pasa esto?</option><option>Cómo funciona</option>
+      <option>Modalidades</option><option>Equipo</option><option>Preguntas</option><option>Pie de página</option><option>Términos y condiciones</option>
+    </select>
+    <label for="dispositivo">Dispositivo y navegador (opcional)</label>
+    <input id="dispositivo" name="dispositivo" maxlength="80" placeholder="Ej.: iPhone 13, Safari">
+    <label for="mensaje">Comentario</label>
+    <textarea id="mensaje" name="mensaje" maxlength="1000" required></textarea>
+    <button type="submit" id="enviar">Enviar comentario</button>
+    <p id="estado" role="status"></p>
+  </form>
+</main>
+<script>
+var f = document.getElementById('f'), estado = document.getElementById('estado'), btn = document.getElementById('enviar');
+f.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var datos = { nombre: f.nombre.value, seccion: f.seccion.value, dispositivo: f.dispositivo.value, mensaje: f.mensaje.value };
+  if (datos.mensaje.trim().length < 3) { estado.className = 'mal'; estado.textContent = 'Escribí un comentario de al menos 3 caracteres.'; f.mensaje.focus(); return; }
+  btn.disabled = true; estado.className = ''; estado.textContent = 'Enviando…';
+  fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) })
+    .then(function (r) { return r.json().then(function (j) { return { r: r, j: j }; }); })
+    .then(function (x) {
+      if (x.r.ok) { estado.className = 'ok'; estado.textContent = '¡Gracias! Recibimos tu comentario.'; f.mensaje.value = ''; }
+      else { estado.className = 'mal'; estado.textContent = x.j.error || 'No se pudo enviar.'; }
+    })
+    .catch(function () { estado.className = 'mal'; estado.textContent = 'No hay conexión con el servidor.'; })
+    .then(function () { btn.disabled = false; });
+});
+</script>
+</body>
+</html>
