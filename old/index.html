@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preciar, presentación del producto</title>
+<link rel="canonical" href="https://xandcari.github.io/landing-preciar/">
+<meta name="description" content="Preciar es una calculadora online y gratuita para encontrar el precio real de lo que vendés. Un proyecto del Equipo 27 de Innova Lab.">
+<meta name="theme-color" content="#faf6ee">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xandcari.github.io/landing-preciar/">
+<meta property="og:site_name" content="Preciar">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Preciar: el precio real de lo que vendés">
+<meta property="og:description" content="Una calculadora online y gratuita para ordenar tus costos, valorar tu tiempo y encontrar un precio que sostenga tu negocio.">
+<meta property="og:image" content="https://xandcari.github.io/landing-preciar/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dos artesanos trabajando en su taller. Preciar, el precio real de lo que vendés.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://xandcari.github.io/landing-preciar/img/compartir.jpg">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101b3b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%2358b4f0'%3EP%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.className+=' js'+(location.hash?' sin-suave':'');setTimeout(function(){if(!window.__rv)document.documentElement.className+=' rv-seguro'},3000)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600;700&display=swap"></noscript>
+<style>
+/* Sistema: una sola grilla (.wrap), un solo ritmo vertical (.sec), dos fondos oscuros y tres claros.
+   Los elementos aparecen una vez al entrar en pantalla; nada se mueve en bucle. */
+:root{
+  --marino:#101b3b; --marino2:#16264f; --marino3:#213872;
+  --celeste:#58b4f0; --hielo:#d8edfb; --azul:#2b5fd9; --lima:#b4e45b;
+  --papel:#faf6ee; --papel2:#f0e9d8; --tinta:#0d1530; --gris:#48516d;
+  --linea:rgba(16,27,59,.12); --lineaClara:rgba(255,255,255,.14);
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --texto:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(56px,7vw,96px);
+  --navh:68px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--navh)}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--texto);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.08;letter-spacing:-.02em}
+p{margin:0;text-wrap:pretty}
+main{overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+:focus-visible{outline:3px solid var(--marino);outline-offset:3px;border-radius:6px}
+.dark :focus-visible,.final :focus-visible,footer :focus-visible,.nav[data-t="marino"] :focus-visible{outline-color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.salto{position:absolute;left:12px;top:-80px;z-index:200;padding:12px 18px;border-radius:10px;background:var(--marino);color:#fff;font-weight:700;text-decoration:none;transition:top .15s}
+.salto:focus{top:12px}
+main:focus{outline:none}
+.wrap{width:min(1280px,100% - 48px);margin-inline:auto}
+@media (max-width:560px){.wrap{width:calc(100% - 40px)}.cta-row .btn{flex:1 1 100%}}
+
+/* Piezas comunes */
+.sec{padding:var(--pad) 0 calc(var(--pad) + 40px)}
+.dark{background:var(--marino);color:#fff}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);font-weight:700;margin-bottom:14px}
+.dark .eyebrow{color:var(--celeste)}
+.h2{font-size:clamp(1.9rem,3.5vw,3rem);font-weight:800}
+.lede{font-size:1.15rem;color:var(--gris);max-width:34em;margin-top:18px}
+.dark .lede{color:rgba(255,255,255,.82)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:var(--texto);transition:background .2s,box-shadow .2s,border-color .2s}
+.btn svg{transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-p{background:var(--marino);color:#fff}
+.btn-p:hover{background:var(--marino3);box-shadow:0 12px 28px -12px rgba(16,27,59,.55)}
+.btn-c{background:var(--celeste);color:var(--marino)}
+.btn-c:hover{background:#7cc6f6;box-shadow:0 12px 30px -10px rgba(88,180,240,.6)}
+.btn-o{background:transparent;color:var(--marino);border-color:rgba(16,27,59,.3)}
+.btn-o:hover{background:rgba(16,27,59,.06)}
+.ok{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:0;margin:26px 0 0;font-size:.95rem;font-weight:600}
+.ok li{display:flex;align-items:center;gap:8px}
+.ok li::before{content:"";width:16px;height:16px;flex:none;background:var(--azul);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.dark .ok li::before{background:var(--celeste)}
+
+/* Aparición única al entrar en pantalla (se activa por JS; sin JS todo se ve) */
+@keyframes sube{from{opacity:0;translate:0 18px}}
+.js .rv{opacity:0}
+.rv-seguro .rv{opacity:1}
+.js .rv.in{opacity:1;animation:sube .8s var(--ease) backwards;animation-delay:var(--d,0ms)}
+@media (forced-colors:active){.dots button{border:1px solid ButtonText;background:ButtonFace}.dots button[aria-current="true"]{background:Highlight;border-color:Highlight}.compo i,.leyenda li::before{forced-color-adjust:none}.compo{outline:1px solid CanvasText}input[type=range]::-webkit-slider-runnable-track{background:ButtonText}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1}}
+
+/* Barra superior: siempre visible; toma el color del fondo de la sección que tiene debajo */
+.nav{--bg:rgba(250,246,238,.94);--tx:var(--gris);--hi:var(--marino);--bd:var(--linea);--ac:var(--azul);--lg-bg:var(--marino);--lg-fg:var(--celeste);--cta-bg:var(--marino);--cta-fg:#fff;
+  position:sticky;top:0;z-index:90;background:var(--bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--bd);transition:background .35s,border-color .35s}
+.nav[data-t="papel2"]{--bg:rgba(240,233,216,.94)}
+.nav[data-t="marino"]{--bg:rgba(16,27,59,.94);--tx:rgba(255,255,255,.76);--hi:#fff;--bd:rgba(255,255,255,.14);--ac:var(--celeste);--lg-bg:var(--celeste);--lg-fg:var(--marino);--cta-bg:var(--celeste);--cta-fg:var(--marino)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none;color:var(--hi);transition:color .35s}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--lg-bg);color:var(--lg-fg);display:grid;place-items:center;font-style:normal;font-size:18px;transition:background .35s,color .35s}
+.nav nav{min-width:0}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;text-decoration:none;font-weight:600;font-size:15px;color:var(--tx);padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap;transition:color .25s,border-color .25s}
+.nav ul a:hover,.nav ul a[aria-current]{color:var(--hi)}
+.nav ul a[aria-current]{border-bottom-color:var(--ac)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14.5px;white-space:nowrap;background:var(--cta-bg);color:var(--cta-fg);transition:background .35s,color .35s,filter .2s}
+.nav .btn:hover{filter:brightness(1.12)}
+@media (max-width:900px){
+  .nav .wrap{flex-wrap:wrap;gap:4px 12px;padding-block:10px 0}
+  .nav .btn{min-height:38px;padding:0 16px;font-size:14px}
+  .nav nav{order:3;flex:1 0 100%;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav ul{gap:22px}
+  .nav ul a{padding:8px 0 9px}
+}
+
+@media (max-width:900px) and (max-height:520px){
+  .nav .wrap{flex-wrap:nowrap;padding-block:0;min-height:54px;gap:14px}
+  .nav nav{order:0;flex:1 1 auto;margin-inline:0;padding-inline:0;min-width:0;overflow-x:auto}
+  .nav ul a{padding:12px 0 10px}
+  .logo{font-size:19px}
+}
+
+/* Botón para volver arriba, uno al pie de cada sección */
+.sec,.demo,.hist,.final{position:relative}
+.subir{position:absolute;right:max(20px,calc((100% - 1280px)/2));bottom:24px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(16,27,59,.3);color:var(--marino);background:transparent;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.subir:hover{background:var(--marino);color:#fff;border-color:var(--marino)}
+.dark .subir,.final .subir{border-color:rgba(255,255,255,.4);color:#fff}
+.dark .subir:hover,.final .subir:hover{background:var(--celeste);color:var(--marino);border-color:var(--celeste)}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav" data-t="papel">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i aria-hidden="true">P</i>Preciar</a>
+    <nav aria-label="Principal"><ul id="tabs">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#calculadora">Calculadora</a></li>
+      <li><a href="#te-pasa">¿Te pasa?</a></li>
+      <li><a href="#como-funciona">Cómo funciona</a></li>
+      <li><a href="#modalidades">Modalidades</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul></nav>
+    <a class="btn" href="https://preciar-kappa.vercel.app/calculadora/producto" target="_blank" rel="noopener">Empezar mi cálculo<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1">
+
+<style>
+/* Portada: foto de fondo en escritorio, texto sobre la zona clara; en pantallas chicas el texto va arriba y la foto abajo */
+.portada{position:relative;background:var(--papel);overflow:hidden;isolation:isolate}
+.portada-txt{padding:56px 0 24px}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--linea);border-radius:999px;font-size:13.5px;font-weight:600;color:var(--marino);background:rgba(16,27,59,.05);margin-bottom:24px}
+.chip b{width:8px;height:8px;border-radius:50%;background:var(--azul)}
+.portada h1{font-size:clamp(2.5rem,4.4vw,4.1rem);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--marino)}
+.real{color:var(--azul);white-space:nowrap}
+@media (max-width:480px){.real{white-space:normal}}
+.portada .lead{font-size:clamp(1.05rem,1.5vw,1.2rem);color:var(--gris);max-width:30em;margin:22px 0 30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.portada-img{display:block;margin:0}
+.portada-img img{display:block;width:min(760px,100%);height:auto;aspect-ratio:1360/900;object-fit:cover;margin-left:auto;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 22%);mask-image:linear-gradient(to bottom,transparent 0,#000 22%)}
+@media (min-width:1101px){
+  .portada{min-height:clamp(600px,40vw,780px);display:flex;align-items:center}
+  .portada-img{position:absolute;inset:0;z-index:-1}
+  .portada-img img{width:min(100%,1920px);height:100%;aspect-ratio:auto;margin:0 0 0 auto;object-position:100% 40%;transform:translateX(max(0px,calc((1920px - 100vw)*.32),calc(.633*min(100vw,1920px) - .5*100vw - 43px)));-webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%);mask-image:linear-gradient(to right,transparent 0,#000 16%)}
+  .portada .wrap{width:min(1280px,100% - 48px)}
+  .portada-txt{padding:72px 0}
+  .portada-txt>*{max-width:min(470px,35vw)}
+}
+
+/* Calculadora de muestra: dos columnas alineadas a la grilla */
+.demo{padding:var(--pad) 0 calc(var(--pad) + 40px)}
+.demo-c{text-align:center}
+.demo-c .lede{margin-inline:auto}
+.demo-c .calc{width:min(720px,100%);margin:clamp(32px,4vw,48px) auto 0;text-align:left}
+.demo-c>.btn{margin-top:32px}
+.calc{background:linear-gradient(165deg,var(--marino3),var(--marino2));border:1px solid var(--lineaClara);border-radius:24px;padding:28px;box-shadow:0 40px 80px -40px rgba(0,0,0,.65)}
+.calc-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:rgba(255,255,255,.78);margin-bottom:16px;gap:10px}
+.calc-top span:first-child{letter-spacing:.1em;text-transform:uppercase;font-size:13px;font-weight:600}
+.etq{padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.1);color:var(--hielo);font-weight:600;font-size:13px}
+.precio-lbl{font-size:14px;color:rgba(255,255,255,.78)}
+.precio{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,7vw,5rem);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;display:flex;align-items:baseline;gap:4px}
+.precio small{font-size:.45em;color:var(--celeste);font-weight:800}
+.compo{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:18px 0 12px;background:rgba(255,255,255,.1);gap:2px}
+.compo i{display:block;height:100%;transition:flex-basis .7s var(--ease);min-width:2px}
+.k-mat{background:#5b7fe0}.k-tie{background:#9bd5fb}.k-fij{background:#7487b8}.k-gan{background:var(--lima)}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;color:rgba(255,255,255,.84);list-style:none;padding:0;margin:0 0 20px}
+.leyenda li{display:flex;align-items:center;gap:7px}
+.leyenda li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}.met span{overflow-wrap:anywhere}
+.met{padding:12px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid var(--lineaClara)}
+.met>span{display:block;font-size:13px;color:rgba(255,255,255,.72);line-height:1.3}
+.met strong{display:block;font-family:var(--display);font-size:1.4rem;font-weight:800;font-variant-numeric:tabular-nums;margin-top:4px}
+.ctrls{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.ctrl label{display:flex;justify-content:space-between;font-size:13px;color:rgba(255,255,255,.88);margin-bottom:4px;gap:8px}
+.ctrl output{color:#fff;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;cursor:pointer;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:9px;background:linear-gradient(90deg,var(--celeste) var(--p,50%),rgba(255,255,255,.2) var(--p,50%))}
+input[type=range]::-moz-range-track{height:5px;border-radius:9px;background:rgba(255,255,255,.2)}
+input[type=range]::-moz-range-progress{height:5px;border-radius:9px;background:var(--celeste)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--celeste);margin-top:-8px;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--celeste)}
+.calc-pie{margin-top:18px;font-size:13.5px;color:rgba(255,255,255,.78);line-height:1.5}
+@media (max-width:560px){.ctrls{grid-template-columns:1fr}.mets{gap:8px}.met strong{font-size:1.15rem}.calc{padding:20px}}
+
+/* Cabecera de sección con foto */
+.cab2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:start;margin-bottom:clamp(36px,5vw,56px)}
+.foto{margin:0}
+.foto img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%,#000 80%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 22%,#000 78%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 30%,#000 80%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 22%,#000 78%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.foto-esc img{aspect-ratio:5/4;object-fit:cover;object-position:50% 48%}
+.foto-emp img{mix-blend-mode:multiply;aspect-ratio:5/4;object-fit:cover;object-position:50% 26%}
+.foto-art img{aspect-ratio:5/4;object-fit:cover;object-position:60% 38%}
+@media (max-width:900px){
+  .cab2{grid-template-columns:1fr}
+  .foto{max-width:520px;width:100%}
+  .foto img{aspect-ratio:16/11;object-fit:cover}
+  .foto-esc img{object-position:50% 52%}
+  .foto-emp img{object-position:56% 24%}
+  .foto-art img{object-position:62% 40%}
+}
+</style>
+
+<section class="portada" id="inicio" data-t="papel" aria-labelledby="h1">
+  <div class="wrap portada-txt">
+    <p class="chip"><b></b>Demo Day · 16 de diciembre de 2026</p>
+    <h1 id="h1">Calculá el <span class="real">precio&nbsp;real</span> de lo que vendés</h1>
+    <p class="lead">Preciar es una calculadora online y gratuita para emprendedores. Ordená tus costos, valorá tu tiempo y encontrá un precio que sostenga tu negocio.</p>
+    <div class="cta-row">
+      <a class="btn btn-p" href="https://preciar-kappa.vercel.app/calculadora/producto" target="_blank" rel="noopener">Empezar mi cálculo<span class="sr-only"> (se abre en una pestaña nueva)</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-o" href="#como-funciona">Ver cómo funciona</a>
+    </div>
+    <ul class="ok"><li>Gratis</li><li>Sin registro</li><li>En 5 pasos</li></ul>
+  </div>
+  <picture class="portada-img">
+    <source media="(min-width:1101px)" type="image/avif" srcset="img/portada-edit-1280.avif 1280w, img/portada-edit-1920.avif 1920w" sizes="100vw">
+    <source media="(min-width:1101px)" type="image/webp" srcset="img/portada-edit-1280.webp 1280w, img/portada-edit-1920.webp 1920w" sizes="100vw">
+    <source type="image/avif" srcset="img/artesanos-680.avif 680w, img/artesanos-1020.avif 1020w, img/artesanos-1360.avif 1360w" sizes="(max-width:760px) 100vw, 760px">
+    <source type="image/webp" srcset="img/artesanos-680.webp 680w, img/artesanos-1020.webp 1020w, img/artesanos-1360.webp 1360w" sizes="(max-width:760px) 100vw, 760px">
+    <img src="img/artesanos-1020.webp" alt="Una artesana y un artesano trabajando con cuero en su taller" width="1360" height="900" fetchpriority="high" decoding="async">
+  </picture>
+</section>
+
+<section class="demo dark" id="calculadora" data-t="marino" aria-labelledby="h-demo">
+  <div class="wrap demo-c">
+    <p class="eyebrow rv">Probala ahora</p>
+    <h2 class="h2 rv" id="h-demo">Movés un número y el precio se actualiza</h2>
+    <p class="lede rv">Es una cuenta de muestra con números inventados. En la app cargás los tuyos y Preciar te muestra el cálculo completo.</p>
+    <div class="calc rv" role="group" aria-label="Calculadora de muestra">
+      <div class="calc-top"><span>Ejemplo · tabla de picada</span><span class="etq">Números de muestra</span></div>
+      <div class="calc-izq">
+      <p class="precio-lbl">Precio sugerido</p>
+      <p class="precio"><small>$</small><span id="o-precio">12.500</span></p>
+      <div class="compo" id="compo" role="img" aria-label="Composición del precio por unidad"><i class="k-mat" id="c-mat"></i><i class="k-tie" id="c-tie"></i><i class="k-fij" id="c-fij"></i><i class="k-gan" id="c-gan"></i></div>
+      <ul class="leyenda" aria-hidden="true">
+        <li style="--c:#5b7fe0">Materiales</li><li style="--c:#9bd5fb">Tu tiempo</li><li style="--c:#7487b8">Otros costos fijos</li><li style="--c:var(--lima)">Tu ganancia</li>
+      </ul>
+      <div class="mets">
+        <div class="met"><span>Costo real por unidad</span><strong>$<span id="o-costo">8.200</span></strong></div>
+        <div class="met"><span>Margen</span><strong><span id="o-margen">34</span>%</strong></div>
+        <div class="met"><span>Punto de equilibrio</span><strong><span id="o-pe">75</span> u.</strong></div>
+      </div>
+      </div>
+      <div class="ctrls">
+        <div class="ctrl"><label for="i-mat">Materiales por unidad <output id="v-mat" aria-hidden="true"></output></label><input id="i-mat" type="range" min="500" max="20000" step="100" value="3900"></div>
+        <div class="ctrl"><label for="i-uni">Unidades por mes <output id="v-uni" aria-hidden="true"></output></label><input id="i-uni" type="range" min="10" max="500" step="5" value="150"></div>
+        <div class="ctrl"><label for="i-hor">Horas de trabajo al mes <output id="v-hor" aria-hidden="true"></output></label><input id="i-hor" type="range" min="10" max="200" step="5" value="80"></div>
+        <div class="ctrl"><label for="i-vh">Lo que querés ganar por hora <output id="v-vh" aria-hidden="true"></output></label><input id="i-vh" type="range" min="1000" max="10000" step="100" value="4000"></div>
+        <div class="ctrl"><label for="i-fij">Otros costos fijos al mes <output id="v-fij" aria-hidden="true"></output></label><input id="i-fij" type="range" min="0" max="800000" step="5000" value="325000"></div>
+        <div class="ctrl"><label for="i-mg">Margen que querés <output id="v-mg" aria-hidden="true"></output></label><input id="i-mg" type="range" min="0" max="90" step="0.1" value="34.4"></div>
+      </div>
+      <p class="calc-pie">Cuenta simplificada de demostración. El margen es sobre el precio de venta: con un margen del 40&nbsp;%, de cada $100 que cobrás, $40 son ganancia. En la app también podés fijar tu precio y ver qué pasa en el Simulador.</p>
+      <p class="sr-only" id="calc-sr" role="status"></p>
+    </div>
+    <a class="btn btn-c rv" href="https://preciar-kappa.vercel.app/calculadora/producto" target="_blank" rel="noopener">Empezar mi cálculo<span class="sr-only"> (se abre en una pestaña nueva)</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<style>
+.prob .h2{max-width:17em}
+.prob .lede{max-width:32em}
+.tachado{text-decoration:line-through;text-decoration-color:#d6453d;text-decoration-thickness:.09em;white-space:nowrap}
+.dudas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;padding:0;margin:0}
+.duda{padding:30px 28px 32px;border-radius:20px;background:#fff;border:1px solid var(--linea)}
+.duda .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--hielo);color:var(--marino);font-family:var(--display);font-weight:800;font-size:1rem;margin-bottom:18px}
+.duda h3{font-size:1.3rem;margin-bottom:10px}
+.duda p{color:var(--gris)}
+.cierra{margin-top:48px;font-family:var(--display);font-weight:800;font-size:clamp(1.3rem,2.6vw,1.9rem);max-width:30em}
+.cierra em{font-style:normal;color:var(--azul)}
+@media (max-width:900px){.dudas{grid-template-columns:1fr}}
+</style>
+<section class="sec prob" id="te-pasa" data-t="papel" aria-labelledby="h-prob">
+  <div class="wrap">
+    <div class="cab2">
+      <div>
+        <p class="eyebrow rv">¿Te pasa esto?</p>
+        <h2 class="h2 rv" id="h-prob">¿Cuánto cobrás por lo que vendés? ¿Y cómo llegaste a ese número?</h2>
+        <p class="lede rv">Muchos emprendedores ponen precio <s class="tachado">a ojo</s> o copiando a la competencia. Así venden, pero el negocio no se sostiene.</p>
+      </div>
+      <figure class="foto foto-esc rv">
+        <picture>
+          <source type="image/avif" srcset="img/escritorio-520.avif 520w, img/escritorio-1040.avif 1040w" sizes="(max-width:900px) 92vw, 520px">
+          <source type="image/webp" srcset="img/escritorio-520.webp 520w, img/escritorio-1040.webp 1040w" sizes="(max-width:900px) 92vw, 520px">
+          <img src="img/escritorio-520.webp" alt="" width="520" height="650" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </div>
+    <ul class="dudas">
+      <li class="duda rv"><span class="n" aria-hidden="true">1</span><h3>No tenés claro cuánto te cuesta cada unidad.</h3><p>Calculás de memoria y es fácil terminar vendiendo por debajo de lo que cuesta producir.</p></li>
+      <li class="duda rv"><span class="n" aria-hidden="true">2</span><h3>Tu tiempo de trabajo no entra en la cuenta.</h3><p>Tu trabajo tiene valor. Si no está en el costo, el precio no lo cubre.</p></li>
+      <li class="duda rv"><span class="n" aria-hidden="true">3</span><h3>No sabés cuánto tenés que vender.</h3><p>Sin ese número, planificar se vuelve difícil.</p></li>
+    </ul>
+    <p class="cierra rv">Las tres se resuelven con <em>tus propios números</em>.</p>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<style>
+.hist{padding:var(--pad) 0 calc(var(--pad) * .5 + 60px)}
+.hist-cab{grid-area:cab;align-self:end}
+.hist-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-areas:"cab esc" "pasos esc";column-gap:clamp(32px,5vw,72px);align-items:center}
+.pasos-col{grid-area:pasos;align-self:start;margin-top:34px}
+.escena{grid-area:esc;position:relative;min-height:500px;border-radius:24px;background:linear-gradient(165deg,var(--marino3),var(--marino2));border:1px solid var(--lineaClara);box-shadow:0 50px 90px -40px rgba(0,0,0,.7);overflow:hidden;display:flex;flex-direction:column}
+.barra{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--lineaClara);font-size:13.5px;font-weight:600;color:rgba(255,255,255,.72)}
+.barra i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.22)}
+.barra em{margin-left:auto;font-style:normal;color:var(--celeste)}
+.pantallas{display:grid;flex:1}
+.pant{grid-area:1/1;padding:26px;display:flex;flex-direction:column;justify-content:center;gap:14px;opacity:0;translate:0 26px;transition:opacity .15s,translate .6s var(--ease);pointer-events:none}
+.pant.on{opacity:1;translate:0 0;transition:opacity .4s .15s,translate .6s var(--ease) .1s}
+.pant h4{font-size:1.25rem;margin:0 0 4px;font-weight:800}
+.opc{display:flex;align-items:center;gap:14px;padding:15px 18px;border-radius:14px;border:1.5px solid var(--lineaClara);background:rgba(255,255,255,.04);font-weight:600}
+.opc.sel{border-color:var(--celeste);background:rgba(88,180,240,.14)}
+.opc .r{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.4);display:grid;place-items:center;flex:none}
+.opc.sel .r{border-color:var(--celeste)}.opc.sel .r::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--celeste)}
+.opc small{display:block;font-weight:400;color:rgba(255,255,255,.72);font-size:13.5px}
+.grupo{display:grid;gap:9px}
+.gt{margin:0;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--celeste)}
+.fila{display:grid;gap:7px}
+.fila .t{display:flex;justify-content:space-between;font-size:14.5px;gap:10px}
+.fila .t b{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fila .bar{height:10px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.fila .bar i{display:block;height:100%;width:0;border-radius:9px;transition:width 1.1s var(--ease) .2s}
+.pant.on .fila .bar i{width:var(--w)}
+.gran{font-family:var(--display);font-weight:800;font-size:clamp(3rem,7vw,4.6rem);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.gran small{font-size:.5em;color:var(--celeste)}
+.sub2{color:rgba(255,255,255,.76);font-size:14.5px}
+.compo2{display:flex;height:18px;border-radius:99px;overflow:hidden;gap:2px}
+.compo2 i{height:100%;display:block;flex:0 0 0;transition:flex-basis 1.1s var(--ease) .2s}
+.pant.on .compo2 i{flex-basis:var(--f)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cajita{padding:14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid var(--lineaClara)}
+.cajita span{font-size:13.5px;color:rgba(255,255,255,.72);display:block}
+.cajita strong{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.sim{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.sim th,.sim td{padding:9px 6px;text-align:right;border-bottom:1px solid var(--lineaClara)}
+.sim thead th{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.78)}
+.sim tbody th{text-align:left;font-weight:400;color:rgba(255,255,255,.88)}
+.sim td{font-weight:700}
+.sim .cambia{color:var(--lima)}
+.sim .cambia::before{content:"↑ ";font-weight:400}
+.esc{display:grid;gap:10px}
+.esc .t{display:flex;justify-content:space-between;font-size:14px;gap:10px}
+.esc .t b{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.esc .bar{height:22px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden}
+.esc .bar i{display:block;height:100%;width:0;border-radius:8px;transition:width 1.2s var(--ease) .2s}
+.pant.on .esc .bar i{width:var(--w)}
+.pasos{display:grid;align-content:center}
+.paso{grid-area:1/1;align-self:start;opacity:0;visibility:hidden;translate:0 34px;transition:opacity .15s,translate .6s var(--ease),visibility 0s .15s}
+.paso.on{opacity:1;visibility:visible;translate:0 0;transition:opacity .4s .15s,translate .6s var(--ease) .1s,visibility 0s}
+.paso.sale{translate:0 -34px}
+.pant.sale{translate:0 -26px}
+.paso .num{color:var(--celeste);font-size:13px;font-weight:700;letter-spacing:.14em;margin-bottom:12px}
+.paso h3{font-size:clamp(1.8rem,3.3vw,2.6rem);font-weight:800;margin-bottom:14px}
+.paso p{font-size:1.12rem;color:rgba(255,255,255,.86);max-width:24em}
+.paso .muestra{margin-top:16px;padding-top:14px;border-top:1px solid var(--lineaClara);font-size:15px;line-height:1.5;color:rgba(255,255,255,.8);max-width:28em}
+.ctl{display:flex;align-items:center;gap:14px;margin-top:34px}
+.pbtn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.pbtn:hover{background:var(--celeste);border-color:var(--celeste);color:var(--marino)}
+.dots{display:flex;gap:2px;align-items:center}
+.dots button{position:relative;width:28px;height:44px;padding:0;border:0;background:transparent;cursor:pointer}
+.dots button::before{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:99px;background:rgba(255,255,255,.4);transition:width .3s var(--ease),margin .3s var(--ease),background .3s}
+.dots button[aria-current="true"]::before{width:26px;margin-left:-13px;background:var(--celeste)}
+.dots button:hover::before{background:rgba(255,255,255,.75)}
+.dots button[aria-current="true"]:hover::before{background:var(--celeste)}
+.pbtn.auto{margin-right:6px}
+html:not(.js) .paso{opacity:1;visibility:visible;translate:none;grid-area:auto;margin-bottom:28px}
+html:not(.js) .pasos{display:block}
+html:not(.js) .ctl,html:not(.js) .escena{display:none}
+@media (max-width:900px){
+  .hist-grid{grid-template-columns:1fr;grid-template-areas:"cab" "esc" "pasos";row-gap:28px;align-items:start}
+  .pasos-col{margin-top:0}
+  .escena{min-height:370px}
+  .pant{padding:18px;gap:10px}
+  .gran{font-size:clamp(2.4rem,11vw,3.4rem)}
+  .opc{padding:10px 14px}
+  .ctl{margin-top:26px}
+}
+</style>
+<section class="hist dark" id="como-funciona" data-t="marino" aria-labelledby="h-como">
+  <div class="wrap">
+    <div class="hist-grid">
+      <div class="hist-cab">
+        <p class="eyebrow rv">Cómo funciona</p>
+        <h2 class="h2 rv" id="h-como">De tus costos a tu precio, en cinco pasos</h2>
+        <p class="lede rv">Sin fórmulas ni planillas. Con tus números, aunque sean estimados.</p>
+      </div>
+      <div class="escena" aria-hidden="true" id="escena">
+        <div class="barra"><i></i><i></i><i></i><span>preciar</span><em id="barra-paso">Paso 1 de 5</em></div>
+        <div class="pantallas">
+          <div class="pant on" data-p="0">
+            <h4>¿Cómo producís?</h4>
+            <div class="opc sel"><span class="r"></span><div>Por lotes o tandas<small>Producís en cantidad en un mismo proceso</small></div></div>
+            <div class="opc"><span class="r"></span><div>Por unidad a medida<small>Armás cada producto de forma individual</small></div></div>
+            <div class="opc"><span class="r"></span><div>Compro y revendo<small>Comprás productos ya terminados</small></div></div>
+          </div>
+          <div class="pant" data-p="1">
+            <h4>Tus costos</h4>
+            <div class="grupo"><p class="gt">Por cada unidad</p><div class="fila"><div class="t"><span>Materiales</span><b>$3.900</b></div></div></div>
+            <div class="grupo"><p class="gt">Por mes</p>
+              <div class="fila"><div class="t"><span>Tu tiempo · 80 h × $4.000</span><b>$320.000</b></div><div class="bar"><i style="--w:98.5%;background:#9bd5fb"></i></div></div>
+              <div class="fila"><div class="t"><span>Otros costos fijos</span><b>$325.000</b></div><div class="bar"><i style="--w:100%;background:#7487b8"></i></div></div>
+            </div>
+            <p class="sub2">Producís 150 unidades por mes.</p>
+          </div>
+          <div class="pant" data-p="2">
+            <h4>Resumen</h4>
+            <p class="sub2">Lo que te cuesta hacer una sola unidad</p>
+            <p class="gran"><small>$</small>8.200</p>
+            <div class="compo2"><i style="--f:47.6%;background:#5b7fe0"></i><i style="--f:26%;background:#9bd5fb"></i><i style="--f:26.4%;background:#7487b8"></i></div>
+            <p class="sub2">Materiales $3.900 · Tu tiempo $2.133 · Otros fijos $2.167</p>
+          </div>
+          <div class="pant" data-p="3">
+            <h4>Precio</h4>
+            <p class="sub2">Con un margen del 34&nbsp;%</p>
+            <p class="gran"><small>$</small>12.500</p>
+            <div class="dos"><div class="cajita"><span>Tu ganancia por unidad</span><strong style="color:var(--lima)">$4.300</strong></div><div class="cajita"><span>Punto de equilibrio</span><strong>75 unidades</strong></div></div>
+          </div>
+          <div class="pant" data-p="4">
+            <h4>Simulador · materiales +10&nbsp;%</h4>
+            <table class="sim"><thead><tr><th scope="col"><span class="sr-only">Concepto</span></th><th scope="col">Hoy</th><th scope="col">Simulado</th></tr></thead><tbody>
+              <tr><th scope="row">Materiales por unidad</th><td>$3.900</td><td class="cambia">$4.290</td></tr>
+              <tr><th scope="row">Costo por unidad</th><td>$8.200</td><td class="cambia">$8.590</td></tr>
+              <tr><th scope="row">Precio de venta</th><td>$12.500</td><td>$12.500</td></tr>
+              <tr><th scope="row">Unidades por mes</th><td>150</td><td>150</td></tr>
+              <tr><th scope="row">Punto de equilibrio</th><td>75 u.</td><td class="cambia">79 u.</td></tr>
+            </tbody></table>
+            <p class="sub2">Solo cambian los materiales. El precio y lo que producís quedan fijos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="pasos-col" role="group" aria-roledescription="carrusel" aria-label="Los cinco pasos de Preciar">
+      <div class="pasos" id="pasos">
+        <article class="paso on" data-p="0"><p class="num">PASO 01</p><h3>Tu producto</h3><p>Elegí entre tres modalidades la que mejor se adapta a tu emprendimiento y contanos cuánto producís.</p><p class="muestra">Ejemplo con cifras de muestra: por lotes o tandas, 150 unidades al mes en total.</p></article>
+        <article class="paso" data-p="1"><p class="num">PASO 02</p><h3>Costos</h3><p>Cargá tus costos fijos, lo que gastás por cada unidad y hasta el valor de tu propio tiempo.</p><p class="muestra">Ejemplo con cifras de muestra: materiales $3.900 por unidad; tu tiempo $320.000 al mes (80 h × $4.000); otros costos fijos $325.000 al mes.</p></article>
+        <article class="paso" data-p="2"><p class="num">PASO 03</p><h3>Resumen</h3><p>Mirá cuánto te cuesta hacer una sola unidad.</p><p class="muestra">Ejemplo con cifras de muestra: $8.200 por unidad. Son $3.900 de materiales más $4.300 de tu tiempo y otros costos fijos ($645.000 al mes ÷ 150 unidades).</p></article>
+        <article class="paso" data-p="3"><p class="num">PASO 04</p><h3>Precio</h3><p>Elegí tu margen o poné tu precio, y mirá tu punto de equilibrio.</p><p class="muestra">Ejemplo con cifras de muestra: con un precio de $12.500 por unidad ganás $4.300 por unidad y cubrís tus costos fijos al vender 75 unidades al mes.</p></article>
+        <article class="paso" data-p="4"><p class="num">PASO 05</p><h3>Simulador</h3><p>Probá qué pasa si cambian tus costos, tu precio o lo que producís.</p><p class="muestra">Ejemplo con cifras de muestra: si los materiales suben 10&nbsp;% (a $4.290) y el precio no cambia, tu costo pasa a $8.590 por unidad y el equilibrio a 79 unidades al mes.</p></article>
+      </div>
+      <div class="ctl" role="group" aria-label="Controles de los pasos">
+        <button class="pbtn auto" id="auto" type="button" aria-label="Pausar avance automático"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path id="auto-ic" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+        <button class="pbtn" id="prev" type="button" aria-label="Paso anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+        <div class="dots" id="dots"><button type="button" aria-current="true" aria-label="Ir al paso 1, Tu producto"></button><button type="button" aria-label="Ir al paso 2, Costos"></button><button type="button" aria-label="Ir al paso 3, Resumen"></button><button type="button" aria-label="Ir al paso 4, Precio"></button><button type="button" aria-label="Ir al paso 5, Simulador"></button></div>
+        <button class="pbtn" id="next" type="button" aria-label="Paso siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="sr-only" id="anuncio" role="status"></p>
+      </div>
+      </div>
+    </div>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<style>
+.mod-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:center}
+.mods{display:grid;gap:12px;margin-top:clamp(24px,3vw,36px)}
+.mod{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:20px;align-items:center;padding:20px 24px;border-radius:20px;background:var(--marino);color:#fff}
+.mod .ic{grid-row:1/4;width:52px;height:52px;border-radius:15px;background:rgba(88,180,240,.16);color:var(--celeste);display:grid;place-items:center}
+.mod h3{font-size:1.3rem;font-weight:800;margin-bottom:4px;align-self:end}
+.mod p{color:rgba(255,255,255,.84);align-self:start}
+.mod .dato{grid-column:2;margin-top:8px;font-size:15px;color:rgba(255,255,255,.9)}
+.mod .dato b{color:var(--celeste);font-weight:700}
+/* La foto del ceramista tiene 328 × 490 px de origen: se muestra chica, en su proporción, para que no se pixele */
+.mod-grid .foto-art{margin:0;width:100%}
+.mod-grid .foto-art picture{display:block}
+.mod-grid .foto-art img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:50% 40%;border-radius:22px;-webkit-mask:none;mask:none}
+@media (max-width:900px){
+  .mod-grid{grid-template-columns:1fr}
+  .mod-grid .foto-art img{aspect-ratio:16/11;object-position:62% 40%}
+  .mod{padding:18px 20px}
+}
+</style>
+<section class="sec modal" id="modalidades" data-t="papel" aria-labelledby="h-mod">
+  <div class="wrap mod-grid">
+    <div>
+      <p class="eyebrow rv">Tres modalidades</p>
+      <h2 class="h2 rv" id="h-mod" style="max-width:14em">Elegí la que se parece a tu emprendimiento</h2>
+      <div class="mods">
+        <article class="mod rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5-9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Por lotes o tandas</h3><p>Producís en cantidad durante un mismo proceso. Por ejemplo: pastelería, velas, cerámica o impresión 3D.</p><p class="dato"><b>Cargás:</b> cuántas unidades salen de cada tanda, cuántas tandas hacés por mes y las horas de cada una.</p></article>
+        <article class="mod rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l3-1 12-12-2-2L4 18l-1 3zM14 6l2 2"/></svg></div><h3>Por unidad a medida</h3><p>Diseñás, armás o construís cada producto de forma individual. Por ejemplo: carpintería a medida, joyería o alta costura.</p><p class="dato"><b>Cargás:</b> cuántas unidades producís por período y las horas que le dedicás a cada una.</p></article>
+        <article class="mod rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13l-1.5 8h-10L7 7zm0 0L6 3H3M9 20h.01M17 20h.01"/></svg></div><h3>Compro y revendo</h3><p>Comprás productos terminados para comercializarlos, sin fabricarlos. Por ejemplo: bazar, tecnología o indumentaria mayorista.</p><p class="dato"><b>Cargás:</b> cuántas unidades vendés por período, lo que te cuesta comprar cada una y tu sueldo.</p></article>
+      </div>
+    </div>
+    <figure class="foto foto-art rv">
+        <picture>
+          <source type="image/avif" srcset="img/ceramista-520.avif 520w, img/ceramista-656.avif 656w" sizes="(max-width:900px) 92vw, 520px">
+          <source type="image/webp" srcset="img/ceramista-520.webp 520w, img/ceramista-656.webp 656w" sizes="(max-width:900px) 92vw, 520px">
+          <img src="img/ceramista-520.webp" alt="" width="520" height="650" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<style>
+.llevas{background:var(--papel2)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0 0 clamp(40px,5vw,56px);border-block:1.5px solid var(--marino);padding:32px 0}
+.num3{display:flex;align-items:center;gap:18px}
+.num3 b{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,7vw,5rem);line-height:.9;letter-spacing:-.04em;color:var(--marino);font-variant-numeric:tabular-nums}
+.num3 span{font-size:1.02rem;line-height:1.35;color:var(--gris);max-width:11em}
+.cards4{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.c4{padding:30px;border-radius:20px;background:#fff;border:1px solid var(--linea);display:flex;gap:20px}
+.c4 .ic{flex:none;width:50px;height:50px;border-radius:14px;background:var(--marino);color:var(--celeste);display:grid;place-items:center}
+.c4 h3{font-size:1.3rem;margin-bottom:8px}
+.c4 p{color:var(--gris)}
+@media (max-width:900px){.nums{grid-template-columns:1fr;gap:24px}.cards4{grid-template-columns:1fr}}
+</style>
+<section class="sec llevas" id="llevas" data-t="papel2" aria-labelledby="h-llevas">
+  <div class="wrap">
+    <div class="cab2">
+      <div>
+        <p class="eyebrow rv">Lo que te llevás</p>
+        <h2 class="h2 rv" id="h-llevas" style="max-width:15em">Decidí tu precio con información, no a ojo</h2>
+      </div>
+      <figure class="foto foto-emp rv">
+        <picture>
+          <source type="image/avif" srcset="img/emprendedora-520.avif 520w, img/emprendedora-1040.avif 1040w" sizes="(max-width:900px) 92vw, 520px">
+          <source type="image/webp" srcset="img/emprendedora-520.webp 520w, img/emprendedora-1040.webp 1040w" sizes="(max-width:900px) 92vw, 520px">
+          <img src="img/emprendedora-520.webp" alt="" width="520" height="650" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </div>
+    <div class="nums rv" role="list" aria-label="Preciar en números">
+      <div class="num3" role="listitem"><b>5</b><span>pasos guiados, de tus costos a tu precio</span></div>
+      <div class="num3" role="listitem"><b>3</b><span>modalidades de cálculo para elegir la tuya</span></div>
+      <div class="num3" role="listitem"><b>$0</b><span>es gratuita y no necesitás registrarte</span></div>
+    </div>
+    <div class="cards4">
+      <article class="c4 rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg></div><div><h3>Tu costo real por unidad</h3><p>Lo que te cuesta hacer una sola unidad.</p></div></article>
+      <article class="c4 rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><div><h3>Un precio con la cuenta a la vista</h3><p>Un precio sugerido según tu margen, o el tuyo, con el cálculo explicado.</p></div></article>
+      <article class="c4 rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><div><h3>Tu punto de equilibrio</h3><p>Cuántas unidades tenés que vender para cubrir tus costos fijos.</p></div></article>
+      <article class="c4 rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h11l3 3v15H5V3zM8 3v6h8M8 15h8"/></svg></div><div><h3>Escenarios y resumen para guardar</h3><p>Compará escenarios y descargá tu resumen en PDF o como imagen. Con una cuenta, tus cálculos quedan guardados para volver a modificarlos.</p></div></article>
+    </div>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<style>
+.team{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;list-style:none;margin:clamp(32px,4vw,48px) 0 0;padding:0}
+.team::-webkit-scrollbar{display:none}
+.team>.per{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start}
+.ctl-eq{margin-top:28px}
+.cuenta{font-size:14px;font-weight:600;color:rgba(255,255,255,.8);font-variant-numeric:tabular-nums;min-width:5.5em;text-align:center}
+.per{padding:26px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid var(--lineaClara);display:flex;flex-direction:column;gap:18px}
+.per.coord{background:rgba(180,228,91,.1);border-color:rgba(180,228,91,.4)}
+.per.coord .av{background:var(--lima)}
+.per.coord .rol{color:var(--lima)}
+.per .cab{display:flex;flex-direction:column;gap:14px}
+.per .cab>div{display:flex;flex-direction:column;gap:2px}
+.av{width:100%;aspect-ratio:1/1;border-radius:14px;background:var(--celeste);color:var(--marino);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6vw,3.2rem);overflow:hidden;position:relative}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;font-size:0;color:transparent}
+.per h3{font-size:1.15rem;line-height:1.2}
+.per .rol{color:var(--celeste);font-weight:600;font-size:.95rem}
+.per ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:auto 0 0}
+.per ul a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.28);text-decoration:none;font-size:14px;font-weight:600;transition:background .2s,border-color .2s}
+.per ul a:hover{background:rgba(88,180,240,.18);border-color:var(--celeste)}
+@media (max-width:980px){.team>.per{flex-basis:calc((100% - 20px)/2)}}
+@media (max-width:640px){.team>.per{flex-basis:84%}.team{gap:14px}}
+</style>
+<section class="sec equipo dark" id="equipo" data-t="marino" aria-labelledby="h-eq">
+  <div class="wrap">
+    <p class="eyebrow rv">Equipo 27 · Innova Lab</p>
+    <h2 class="h2 rv" id="h-eq">Conocé al equipo de Preciar</h2>
+    <p class="lede rv">Ocho personas de data, diseño, backend, frontend y calidad, de la mano de María del Valle Bustos, trabajando juntas para transformar una idea en un producto digital.</p>
+    <ul class="team rv" id="team" tabindex="0" aria-label="Equipo de Preciar, 9 personas">
+      <li class="per"><div class="cab"><span class="av">SC<img src="fotos/samanta-crisci.webp" width="800" height="800" loading="lazy" decoding="async" alt="Foto de Samanta Crisci"></span><div><h3>Samanta Crisci</h3><p class="rol">Data Analyst</p></div></div><ul><li><a href="https://www.linkedin.com/in/samanta-crisci-55299938b" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de Samanta Crisci (se abre en una pestaña nueva)</span></a></li><li><a href="https://github.com/samantacrisci" target="_blank" rel="noopener">GitHub<span class="sr-only"> de Samanta Crisci (se abre en una pestaña nueva)</span></a></li></ul></li>
+      <li class="per"><div class="cab"><span class="av" aria-hidden="true">LF</span><div><h3>Lucrecia Finke</h3><p class="rol">Diseñadora UX/UI</p></div></div><ul><li><a href="https://ar.linkedin.com/in/lucrecia-finke" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de Lucrecia Finke (se abre en una pestaña nueva)</span></a></li></ul></li>
+      <li class="per"><div class="cab"><span class="av">CL<img src="fotos/carina-luna.webp" width="800" height="800" loading="lazy" decoding="async" alt="Foto de Carina Alejandra Luna"></span><div><h3>Carina Alejandra Luna</h3><p class="rol">Frontend</p></div></div><ul><li><a href="https://www.linkedin.com/in/carina-alejandra-luna" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de Carina Alejandra Luna (se abre en una pestaña nueva)</span></a></li><li><a href="https://xandcari.github.io/carina-luna/" target="_blank" rel="noopener">Portfolio<span class="sr-only"> de Carina Alejandra Luna (se abre en una pestaña nueva)</span></a></li><li><a href="https://github.com/xandcari" target="_blank" rel="noopener">GitHub<span class="sr-only"> de Carina Alejandra Luna (se abre en una pestaña nueva)</span></a></li></ul></li>
+      <li class="per"><div class="cab"><span class="av">MC<img src="fotos/melani-campero-medina.webp" width="800" height="800" loading="lazy" decoding="async" alt="Foto de Melani Milenka Campero Medina"></span><div><h3>Melani Milenka Campero Medina</h3><p class="rol">Diseñadora UX/UI</p></div></div><ul><li><a href="https://www.linkedin.com/in/melani-milenka-campero-medina-a67479350" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de Melani Milenka Campero Medina (se abre en una pestaña nueva)</span></a></li><li><a href="https://github.com/MelCampero11" target="_blank" rel="noopener">GitHub<span class="sr-only"> de Melani Milenka Campero Medina (se abre en una pestaña nueva)</span></a></li></ul></li>
+      <li class="per"><div class="cab"><span class="av">UR<img src="fotos/uriel-ramirez-kloster.webp" width="800" height="800" loading="lazy" decoding="async" alt="Foto de Uriel Ramirez Kloster"></span><div><h3>Uriel Ramirez Kloster</h3><p class="rol">Backend</p></div></div><ul><li><a href="https://www.linkedin.com/in/uriel-ramirez-kloster" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de Uriel Ramirez Kloster (se abre en una pestaña nueva)</span></a></li><li><a href="https://github.com/urielramirez99" target="_blank" rel="noopener">GitHub<span class="sr-only"> de Uriel Ramirez Kloster (se abre en una pestaña nueva)</span></a></li></ul></li>
+      <li class="per"><div class="cab"><span class="av" aria-hidden="true">JR</span><div><h3>Joaquín Rodríguez</h3><p class="rol">Backend</p></div></div></li>
+      <li class="per"><div class="cab"><span class="av" aria-hidden="true">BR</span><div><h3>Belén Ruiz Díaz</h3><p class="rol">Frontend</p></div></div><ul><li><a href="https://www.linkedin.com/in/rocio-ruiz-diaz" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de Belén Ruiz Díaz (se abre en una pestaña nueva)</span></a></li><li><a href="https://github.com/RocioRuizDiaz" target="_blank" rel="noopener">GitHub<span class="sr-only"> de Belén Ruiz Díaz (se abre en una pestaña nueva)</span></a></li></ul></li>
+      <li class="per"><div class="cab"><span class="av" aria-hidden="true">LM</span><div><h3>Luisa Fernanda Medina</h3><p class="rol">QA</p></div></div></li>
+      <li class="per coord"><div class="cab"><span class="av" aria-hidden="true">MB</span><div><h3>María del Valle Bustos</h3><p class="rol">Coordinación</p></div></div><ul><li><a href="https://www.linkedin.com/in/mar%C3%ADa-del-valle-bustos-8a7353148" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> de María del Valle Bustos (se abre en una pestaña nueva)</span></a></li></ul></li>
+    </ul>
+    <div class="ctl ctl-eq" role="group" aria-label="Mover el carrusel del equipo">
+      <button class="pbtn" id="eprev" type="button" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+      <span class="cuenta" id="ecuenta">1–3 de 9</span>
+      <p class="sr-only" id="anuncio-eq" role="status"></p>
+      <button class="pbtn" id="enext" type="button" aria-label="Siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<style>
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:start}
+.qs{display:grid;gap:12px}
+details{border-radius:16px;background:#fff;border:1px solid var(--linea);transition:box-shadow .3s}
+details[open]{box-shadow:0 20px 44px -26px rgba(16,27,59,.4)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 24px;font-family:var(--display);font-weight:800;font-size:1.15rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+" / "";font-size:1.7rem;line-height:1;color:var(--azul);transition:rotate .3s}
+details[open] summary::after{rotate:45deg}
+details p{padding:0 24px 22px;color:var(--gris);max-width:40em}
+.final{background:radial-gradient(70% 90% at 50% 0%,rgba(88,180,240,.2),transparent 70%),var(--marino);color:#fff;text-align:center;padding:var(--pad) 0 calc(var(--pad) + 40px)}
+.final h2{font-size:clamp(2.2rem,5vw,4rem);font-weight:800;max-width:13em;margin:0 auto 18px}
+.final p{color:rgba(255,255,255,.84);font-size:1.15rem;margin-bottom:32px}
+.final .btn{min-height:56px;padding:0 32px;font-size:17px}
+footer{background:#0a1329;color:rgba(255,255,255,.78);padding:48px 0 24px;font-size:14.5px}
+footer a{color:var(--celeste)}
+.pie-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.14)}
+.pie-logo{font-family:var(--display);font-weight:800;font-size:1.5rem;color:#fff;letter-spacing:-.02em;margin-bottom:8px}
+.pie-marca p:nth-child(2){max-width:26em;line-height:1.5}
+.pie-tit{font-weight:700;color:#fff;margin-bottom:12px;font-size:.95rem}
+.pie-col ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.pie-col a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none}
+.pie-col a:hover,.pie-base a:hover{text-decoration:underline}
+.redes{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.red{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;border:1px dashed rgba(255,255,255,.32);color:rgba(255,255,255,.82);font-weight:600;font-size:13.5px}
+.red em{font-style:normal;font-weight:400;font-size:12px;color:rgba(255,255,255,.7)}
+a.red{border-style:solid;color:#fff;text-decoration:none}
+a.red:hover{border-color:var(--celeste);background:rgba(88,180,240,.16)}
+.pie-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:20px;font-size:13.5px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr}}
+@media (max-width:360px){.met{padding:10px 8px}.met strong{font-size:1rem}.mets{gap:6px}}
+@media (max-width:340px){.escena{min-height:410px}.dos{grid-template-columns:1fr}.nav .btn{display:none}}
+@media (max-height:500px) and (max-width:900px){.nav .btn{display:none}}
+html.sin-suave{scroll-behavior:auto!important}
+.pbtn[hidden]{display:none}
+html:not(.js) .ctrls,html:not(.js) .compo,html:not(.js) .leyenda{display:none}
+.cajita strong{white-space:nowrap}
+@media (max-width:400px){.precio{font-size:clamp(2rem,11vw,3.2rem)}.met strong{white-space:nowrap}}
+@media (min-width:901px){
+  .sec,.demo{padding-top:clamp(16px,3.6vh,48px);padding-bottom:clamp(60px,8vh,96px)}
+  .hist{padding-top:clamp(16px,3.6vh,48px);padding-bottom:clamp(60px,8vh,96px)}
+  .h2{font-size:clamp(1.55rem,4.4vh,3rem)}
+  .lede{font-size:clamp(.98rem,2.3vh,1.15rem);margin-top:clamp(8px,1.6vh,18px)}
+  .demo-c .calc{width:min(1040px,100%);margin-top:clamp(14px,2.4vh,32px);padding:clamp(16px,2.6vh,28px) 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:40px}
+  .calc-top,.calc-pie{grid-column:1/-1}
+  .calc-top{margin-bottom:clamp(6px,1.4vh,16px)}
+  .calc .ctrls{grid-template-columns:1fr 1fr;gap:clamp(6px,1.6vh,16px) 18px;align-content:center}
+  .calc .ctrl label{font-size:12.5px}
+  .calc input[type=range]{height:24px}
+  .precio{font-size:clamp(2.6rem,7vh,4.4rem)}
+  .compo{margin:clamp(8px,1.6vh,18px) 0 10px}
+  .leyenda{margin-bottom:clamp(8px,1.6vh,18px)}
+  .mets{margin-bottom:0}
+  .calc-pie{margin-top:clamp(8px,1.6vh,16px);font-size:12.5px}
+  .demo-c>.btn{margin-top:clamp(12px,2.2vh,28px)}
+}
+
+@media (min-width:901px){
+  .cab2{margin-bottom:clamp(14px,3vh,40px);align-items:center}
+  .cab2 .foto img{aspect-ratio:auto;height:clamp(170px,34vh,360px);object-fit:cover}
+  .dudas{gap:clamp(10px,1.6vw,20px)}
+  .duda{padding:clamp(12px,2.4vh,26px) clamp(16px,1.6vw,26px)}
+  .duda .n{width:32px;height:32px;margin-bottom:clamp(6px,1.4vh,14px);font-size:.95rem}
+  .duda h3{font-size:clamp(1rem,2.5vh,1.25rem);margin-bottom:6px}
+  .duda p{font-size:clamp(.9rem,2vh,1rem);line-height:1.45}
+  .cierra{margin-top:clamp(12px,2.6vh,36px);font-size:clamp(1.05rem,2.8vh,1.7rem)}
+  /* modalidades */
+  .mods{gap:clamp(8px,1.4vh,12px);margin-top:clamp(12px,2.4vh,28px)}
+  .mod{padding:clamp(10px,2vh,20px) 22px;border-radius:18px}
+  .mod h3{font-size:clamp(1.05rem,2.6vh,1.3rem)}
+  .mod p{font-size:clamp(.88rem,2vh,1rem);line-height:1.4}
+  .mod .dato{margin-top:4px;font-size:clamp(.82rem,1.9vh,.95rem)}
+  .mod-grid .foto-art img{max-height:clamp(260px,62vh,520px);width:auto;max-width:100%;margin-inline:auto}
+  .mod-grid .foto-art{display:flex;justify-content:flex-end}
+  /* qué te llevás */
+  .nums{padding:clamp(10px,2vh,28px) 0;margin-bottom:clamp(14px,3vh,40px)}
+  .num3 b{font-size:clamp(2.4rem,7vh,4.4rem)}
+  .num3 span{font-size:.95rem}
+  .cards4{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+  .c4{flex-direction:column;gap:10px;padding:clamp(14px,2.2vh,24px)}
+  .c4 h3{font-size:clamp(1rem,2.4vh,1.15rem)}
+  .c4 p{font-size:clamp(.86rem,1.9vh,.96rem);line-height:1.4}
+  /* equipo */
+  .team{margin-top:clamp(14px,2.6vh,36px)}
+  .per{padding:clamp(14px,2.2vh,24px);gap:clamp(8px,1.6vh,16px)}
+  .per .av{aspect-ratio:16/9}
+  .per .av img{object-position:50% 22%}
+}
+@media (min-width:901px){
+  .cab2 .foto img{height:clamp(130px,25vh,320px)}
+  .team .per .av{aspect-ratio:2/1}
+  #equipo .lede{max-width:46em}
+}
+@media (min-width:901px) and (max-height:780px){
+  #equipo .lede{display:none}
+  .per .av{aspect-ratio:21/9}
+}
+@media (min-width:901px){
+  /* equipo: las 9 personas a la vista, sin deslizar */
+  #equipo .lede{display:block}
+  .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:clamp(8px,1.6vh,16px);scroll-snap-type:none}
+  .team>.per{flex:none}
+  .team .per{flex-direction:row;align-items:center;padding:clamp(8px,1.6vh,16px) 18px;gap:12px;border-radius:16px}
+  .team .per .cab{flex-direction:row;align-items:center;gap:14px;flex:1;min-width:0}
+  .team .per .av{width:clamp(56px,9vh,84px);flex:none;aspect-ratio:1/1;border-radius:12px;font-size:1.4rem}
+  .team .per h3{font-size:1.02rem}
+  .team .per .rol{font-size:.86rem}
+  .team .per ul{flex-direction:column;flex-wrap:nowrap;gap:4px;margin:0;flex:none}
+  .team .per ul a{min-height:30px;padding:0 10px;font-size:13px}
+  .ctl-eq{display:none}
+}
+@media (min-width:901px) and (min-height:560px){
+  .sec,.demo,.hist{min-height:calc(100svh - var(--navh));display:flex;flex-direction:column;justify-content:center}
+  .sec>.wrap,.demo>.wrap,.hist>.wrap{width:min(1280px,100% - 48px)}
+}
+@media (max-width:400px){
+  .mets{grid-template-columns:1fr;gap:6px}
+  .met{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px}
+  .met>span{flex:1;min-width:0}
+  .met strong{margin-top:0;flex:none;font-size:1.2rem}
+}
+.foto-faq{margin-top:clamp(12px,2.4vh,28px);max-width:480px}
+.foto-faq img{aspect-ratio:16/10;object-fit:cover;object-position:50% 38%}
+@media (max-width:900px){.foto-faq{margin-inline:0}.foto-faq img{aspect-ratio:16/10}}
+@media (min-width:901px){.foto-faq img{max-height:clamp(150px,34vh,300px);width:100%}}
+@media (min-width:901px) and (max-height:740px){.demo-c .lede{display:none}}
+@media (min-width:901px) and (max-height:720px){
+  .cab2{grid-template-columns:1fr;margin-bottom:12px}
+  .cab2 .foto{display:none}
+  .mod-grid .foto-art{display:none}
+  .mod-grid{grid-template-columns:1fr}
+  .mods{gap:6px}
+  .mod{padding:8px 18px}
+  .mod .dato{display:none}
+  .demo-c .lede{display:none}
+  .demo-c .calc{padding:12px 24px}
+  .precio{font-size:clamp(2.2rem,6vh,3.2rem)}
+  .calc-pie{display:none}
+  .hist-cab .lede,.hist-cab p:not(.eyebrow){font-size:.95rem}
+  .nums{padding:8px 0;margin-bottom:12px}
+  .num3 b{font-size:2.4rem}
+  .c4{padding:12px 16px}
+  .c4 p{font-size:.86rem}
+  .team .per{padding:8px 14px}
+  .team .per .av{width:48px}
+  #equipo .lede{display:none}
+}
+@media (min-width:901px) and (max-height:720px){
+  .escena{min-height:380px}
+  .pasos-col{margin-top:12px}
+  .hist-cab .lede{display:none}
+  .hist .h2{font-size:clamp(1.4rem,4vh,2rem)}
+}
+</style>
+<section class="sec faq" id="preguntas" data-t="papel" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="eyebrow rv">Preguntas</p>
+      <h2 class="h2 rv" id="h-faq">Lo que más nos preguntan</h2>
+      <figure class="foto foto-faq rv">
+        <picture>
+          <source type="image/avif" srcset="img/panadera-1000.avif 1003w" sizes="(max-width:900px) 92vw, 460px">
+          <source type="image/webp" srcset="img/panadera-640.webp 640w, img/panadera-1000.webp 1003w" sizes="(max-width:900px) 92vw, 460px">
+          <img src="img/panadera-640.webp" alt="" width="640" height="356" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </div>
+    <div class="qs">
+      <details class="rv"><summary>¿Qué es el punto de equilibrio?</summary><p>Es lo mínimo que tenés que vender para cubrir tus costos. No es tu meta, es tu piso.</p></details>
+      <details class="rv"><summary>¿Por qué tengo que cargar mi tiempo de trabajo?</summary><p>Porque tu trabajo también cuesta. Lo calculamos como un costo fijo mensual: las horas que le dedicás por la plata que querés ganar por hora.</p></details>
+      <details class="rv"><summary>¿Necesito crear una cuenta?</summary><p>No. Podés calcular sin cuenta y tu borrador queda solo en tu navegador. La cuenta es opcional: sirve para guardar tus cálculos y compartirlos con un link.</p></details>
+      <details class="rv"><summary>¿Reemplaza a un contador?</summary><p>No. Preciar es una ayuda para decidir y no reemplaza el asesoramiento de un contador.</p></details>
+    </div>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+
+<section class="final" id="final" data-t="marino" aria-labelledby="h-fin">
+  <div class="wrap">
+    <h2 id="h-fin" class="rv">Una forma clara de ponerle precio a lo que hacés</h2>
+    <p class="rv">Probala con tus números. No necesitás registrarte.</p>
+    <a class="btn btn-c rv" href="https://preciar-kappa.vercel.app/calculadora/producto" target="_blank" rel="noopener">Empezar mi cálculo<span class="sr-only"> (se abre en una pestaña nueva)</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <a class="subir" href="#inicio" aria-label="Volver arriba"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie-grid">
+    <div class="pie-marca">
+      <p class="pie-logo">Preciar</p>
+      <p>La calculadora online y gratuita para ponerle precio a lo que vendés.</p>
+      <!-- Redes: cuando el equipo tenga cada enlace, cambiar el <span class="red"> por <a class="red" href="..."> y quitar el aviso "Próximamente". -->
+      <ul class="redes" aria-label="Redes sociales">
+        <li><span class="red"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span><em>Próximamente</em></span></li>
+        <li><span class="red"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13c0-1.4 1-2 2.1-2S16 11.8 16 13.2V16"/></svg><span>LinkedIn</span><em>Próximamente</em></span></li>
+        <li><span class="red"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg><span>YouTube</span><em>Próximamente</em></span></li>
+      </ul>
+    </div>
+    <nav class="pie-col" aria-label="Secciones de la página">
+      <p class="pie-tit">Producto</p>
+      <ul>
+        <li><a href="#calculadora">Calculadora de muestra</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-col" aria-label="Legal y contacto">
+      <p class="pie-tit">Información</p>
+      <ul>
+        <li><a href="terminos.html">Términos y condiciones</a></li>
+        <li><a href="#equipo">Contacto: perfiles del equipo</a></li>
+        <li><a href="https://github.com/e27-innovaLab/calc-int" target="_blank" rel="noopener">Código en GitHub<span class="sr-only"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap pie-base">
+    <span>©2026 Preciar · Team27 · Un proyecto de InnovaLab</span>
+    <span>Los cálculos son orientativos. <a href="terminos.html">Leer términos</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  setTimeout(function(){ document.documentElement.classList.remove('sin-suave'); }, 800);
+  var mqRed = window.matchMedia('(prefers-reduced-motion: reduce)'), reduce = mqRed.matches;
+  var fmt = new Intl.NumberFormat('es-AR');
+  function $(id){return document.getElementById(id)}
+
+  /* barra superior: siempre visible; toma el color de la sección que tiene debajo y marca la pestaña activa */
+  var nav = $('nav'), tabs = [].slice.call(document.querySelectorAll('#tabs a')), tick = false;
+  var secs = tabs.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
+  var temas = [].slice.call(document.querySelectorAll('section[data-t]'));
+  var actual = -1, tema = '';
+  function medir(){ document.documentElement.style.setProperty('--navh', nav.offsetHeight + 'px'); }
+  function revisar(){
+    var y = nav.offsetHeight + 2, t = 'papel', i, r;
+    for(i=0;i<temas.length;i++){ r = temas[i].getBoundingClientRect(); if(r.top <= y && r.bottom > y){ t = temas[i].dataset.t; break; } }
+    if(t !== tema){ tema = t; nav.dataset.t = t; }
+    var k = 0;
+    for(i=0;i<secs.length;i++){ if(secs[i] && secs[i].getBoundingClientRect().top <= y + 8) k = i; }
+    if(innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = secs.length - 1;
+    if(k !== actual){
+      actual = k;
+      tabs.forEach(function(a,j){ if(j===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
+      var cont = tabs[k].closest('nav');
+      if(cont.scrollWidth > cont.clientWidth) cont.scrollTo({left: tabs[k].offsetLeft - 24, behavior: reduce ? 'auto' : 'smooth'});
+    }
+  }
+  addEventListener('scroll', function(){
+    if(tick) return; tick = true;
+    requestAnimationFrame(function(){ revisar(); tick = false; });
+  }, {passive:true});
+  addEventListener('resize', function(){ medir(); revisar(); });
+  medir(); revisar();
+
+  /* aparición única de los elementos, escalonada dentro de cada grupo */
+  var rvs = [].slice.call(document.querySelectorAll('.rv'));
+  var cuenta = new Map();
+  rvs.forEach(function(el){
+    var p = el.parentNode, n = cuenta.get(p) || 0;
+    el.style.setProperty('--d', Math.min(n, 4)*90 + 'ms');
+    cuenta.set(p, n+1);
+  });
+  if('IntersectionObserver' in window){
+    var ioR = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ioR.unobserve(e.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+    rvs.forEach(function(el){ ioR.observe(el); });
+  } else {
+    rvs.forEach(function(el){ el.classList.add('in'); });
+  }
+  window.__rv = 1;
+
+  /* calculadora de muestra */
+  var el = {
+    mat:$('i-mat'), uni:$('i-uni'), hor:$('i-hor'), vh:$('i-vh'), fij:$('i-fij'), mg:$('i-mg')
+  };
+  var shown = {precio:12500, costo:8200, pe:75};
+  var anim = {};
+  function tween(key, node, to){
+    if(reduce){ shown[key]=to; node.textContent = fmt.format(to); return; }
+    cancelAnimationFrame(anim[key]);
+    var from = shown[key], t0 = performance.now(), dur = 420;
+    (function step(now){
+      var k = Math.min(1,(now-t0)/dur), e = 1-Math.pow(1-k,3);
+      var v = Math.round(from + (to-from)*e);
+      node.textContent = fmt.format(v); shown[key] = v;
+      if(k<1) anim[key] = requestAnimationFrame(step); else shown[key]=to;
+    })(t0);
+  }
+  var avisa = false, srT = null;
+  function avisar(precio, costo, mg, pe){
+    clearTimeout(srT);
+    srT = setTimeout(function(){
+      $('calc-sr').textContent = 'Precio sugerido $' + fmt.format(precio) + '. Costo real por unidad $' + fmt.format(Math.round(costo)) + '. Margen ' + Math.round(mg) + ' por ciento. Punto de equilibrio: ' + (pe === null ? 'no se alcanza con este precio' : fmt.format(pe) + ' unidades') + '.';
+    }, 700);
+  }
+  function calc(){
+    var mat=+el.mat.value, u=+el.uni.value, hor=+el.hor.value, vh=+el.vh.value, fij=+el.fij.value, mg=+el.mg.value;
+    var tiempo = hor*vh, F = tiempo + fij;
+    var costo = mat + F/u;
+    var precio = Math.round(costo/(1-mg/100)/10)*10;
+    var pe = precio>mat ? Math.ceil(F/(precio-mat)-1e-9) : null;
+    var gan = Math.max(0, precio-costo);
+    $('v-mat').textContent = '$'+fmt.format(mat);
+    $('v-uni').textContent = fmt.format(u);
+    $('v-hor').textContent = fmt.format(hor)+' h';
+    $('v-vh').textContent = '$'+fmt.format(vh);
+    $('v-fij').textContent = '$'+fmt.format(fij);
+    $('v-mg').textContent = mg.toFixed(1).replace('.',',')+'\u00a0%';
+    Object.keys(el).forEach(function(k){
+      var i=el[k], p=(i.value-i.min)/(i.max-i.min)*100; i.style.setProperty('--p', p+'%');
+      i.setAttribute('aria-valuetext', $('v-'+k).textContent);
+    });
+    if(avisa) avisar(precio, costo, mg, pe);
+    tween('precio', $('o-precio'), precio);
+    tween('costo', $('o-costo'), Math.round(costo));
+    if(pe===null){ $('o-pe').textContent='—'; } else { tween('pe', $('o-pe'), pe); }
+    $('o-margen').textContent = Math.round(mg);
+    var tot = Math.max(precio, costo) || 1;
+    function fb(id,v){ $(id).style.flexBasis = (v/tot*100)+'%'; }
+    fb('c-mat', mat); fb('c-tie', tiempo/u); fb('c-fij', fij/u); fb('c-gan', gan);
+    $('compo').setAttribute('aria-label', 'Composición del precio por unidad: materiales $' + fmt.format(Math.round(mat)) + ', tu tiempo $' + fmt.format(Math.round(tiempo/u)) + ', otros costos fijos $' + fmt.format(Math.round(fij/u)) + ', tu ganancia $' + fmt.format(Math.round(gan)));
+  }
+  Object.keys(el).forEach(function(k){ el[k].addEventListener('input', function(){ avisa = true; calc(); }); });
+  calc();
+
+  /* recorrido: carrusel de cinco pasos. Avanza solo mientras está a la vista, se detiene ante cualquier acción
+     de la persona (clic, teclado, foco) y solo vuelve a avanzar con el botón de pausa/reanudar */
+  var pasos = [].slice.call(document.querySelectorAll('.paso'));
+  var pants = [].slice.call(document.querySelectorAll('.pant'));
+  var dots = [].slice.call(document.querySelectorAll('#dots button'));
+  var TIT = ['Tu producto','Costos','Resumen','Precio','Simulador'];
+  var N = pasos.length, idx = 0, timer = null, enVista = false, detenido = false, encima = false;
+  var btnAuto = $('auto'), icAuto = $('auto-ic');
+  function activar(n, anunciar){
+    var prev = idx; idx = (n + N) % N;
+    pasos.forEach(function(p,i){ p.classList.toggle('on', i===idx); p.classList.toggle('sale', i===prev && prev!==idx); });
+    pants.forEach(function(p,i){ p.classList.toggle('on', i===idx); p.classList.toggle('sale', i===prev && prev!==idx); });
+    dots.forEach(function(p,i){ if(i===idx) p.setAttribute('aria-current','true'); else p.removeAttribute('aria-current'); });
+    $('barra-paso').textContent = 'Paso '+(idx+1)+' de '+N;
+    if(anunciar) $('anuncio').textContent = 'Paso '+(idx+1)+' de '+N+': '+TIT[idx];
+  }
+  function botonAuto(){
+    btnAuto.setAttribute('aria-label', detenido ? 'Reanudar avance automático' : 'Pausar avance automático');
+    icAuto.setAttribute('d', detenido ? 'M8 5v14l11-7z' : 'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z');
+  }
+  function programar(){
+    clearInterval(timer); timer = null;
+    if(reduce || !enVista || detenido || encima || document.hidden) return;
+    timer = setInterval(function(){ activar(idx+1, false); }, 5500);
+  }
+  function parar(){ if(!detenido){ detenido = true; botonAuto(); programar(); } }
+  function ir(n){ parar(); activar(n, true); }
+  btnAuto.hidden = reduce;
+  btnAuto.addEventListener('click', function(){ detenido = !detenido; botonAuto(); programar(); });
+  dots.forEach(function(d,i){ d.addEventListener('click', function(){ ir(i); }); });
+  $('prev').addEventListener('click', function(){ ir(idx-1); });
+  $('next').addEventListener('click', function(){ ir(idx+1); });
+  var zona = document.querySelector('.hist-grid');
+  zona.addEventListener('pointerenter', function(){ encima = true; programar(); });
+  zona.addEventListener('pointerleave', function(){ encima = false; programar(); });
+  zona.addEventListener('focusin', function(e){ if(e.target !== btnAuto) parar(); });
+  document.addEventListener('visibilitychange', programar);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ enVista = e.isIntersecting; programar(); });
+    }, {threshold:.3}).observe(zona);
+  } else { enVista = true; programar(); }
+
+  /* carrusel del equipo: solo manual (flechas, deslizar, teclado); no se mueve solo */
+  var tr = $('team'), tcards = [].slice.call(tr.children), tq = false, tAn = null;
+  function tpaso(){ return tcards.length > 1 ? tcards[1].offsetLeft - tcards[0].offsetLeft : tr.clientWidth; }
+  function tmover(dir){
+    var max = tr.scrollWidth - tr.clientWidth, x = tr.scrollLeft + dir*tpaso();
+    if(dir > 0 && tr.scrollLeft >= max - 4) x = 0; else if(dir < 0 && tr.scrollLeft <= 4) x = max;
+    tr.scrollTo({left:x, behavior: reduce ? 'auto' : 'smooth'});
+  }
+  function tcuenta(){
+    var p = tpaso(), a = Math.round(tr.scrollLeft / p) + 1, v = Math.max(1, Math.round(tr.clientWidth / p));
+    var b = Math.min(tcards.length, a + v - 1);
+    $('ecuenta').textContent = (a === b ? a : a + '–' + b) + ' de ' + tcards.length;
+  }
+  function tanunciar(){
+    clearTimeout(tAn);
+    tAn = setTimeout(function(){ $('anuncio-eq').textContent = 'Mostrando ' + $('ecuenta').textContent.replace('–',' a '); }, 800);
+  }
+  $('eprev').addEventListener('click', function(){ tmover(-1); tanunciar(); });
+  $('enext').addEventListener('click', function(){ tmover(1); tanunciar(); });
+  tr.addEventListener('scroll', function(){
+    if(tq) return; tq = true;
+    requestAnimationFrame(function(){ tq = false; tcuenta(); });
+  }, {passive:true});
+  tr.addEventListener('keydown', function(e){
+    if(e.target !== tr) return;
+    if(e.key==='ArrowRight'){ e.preventDefault(); tmover(1); tanunciar(); }
+    else if(e.key==='ArrowLeft'){ e.preventDefault(); tmover(-1); tanunciar(); }
+  });
+  tr.addEventListener('focusin', function(e){
+    var c = e.target.closest ? e.target.closest('.per') : null; if(!c) return;
+    tr.scrollTo({left: c.offsetLeft - tcards[0].offsetLeft, behavior: reduce ? 'auto' : 'smooth'});
+  });
+  if(mqRed.addEventListener) mqRed.addEventListener('change', function(e){ reduce = e.matches; btnAuto.hidden = reduce; programar(); });
+  addEventListener('resize', tcuenta); tcuenta();
+})();
+</script>
+</body>
+</html>
